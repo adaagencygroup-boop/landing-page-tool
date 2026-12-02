@@ -1,5 +1,5 @@
 /* ==========================================================================
-   FB Automator Pro — Trang hướng dẫn sử dụng
+   ADA Facebook Automator — Trang hướng dẫn sử dụng
    JavaScript thuần (ES6), không framework, không build step.
 
    01. Khởi động và dò khả năng

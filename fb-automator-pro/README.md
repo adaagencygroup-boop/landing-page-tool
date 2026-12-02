@@ -1,4 +1,4 @@
-# FB Automator Pro — Landing Page
+# ADA Facebook Automator — Landing Page
 
 Landing page SaaS nền sáng, cao cấp. Viết tay bằng **HTML5 + CSS3 + JavaScript
 thuần (ES6)** — không framework, không bundler, không build step.
@@ -31,7 +31,7 @@ fb-automator-pro/
 │   ├── main.js         # Menu, hiệu ứng cuộn, accordion, thị sai
 │   └── docs.js         # Mục lục, cuộn mượt, làm nổi mục đang đọc
 └── assets/
-    ├── icons/          # favicon.svg
+    ├── icons/          # favicon.png, apple-touch-icon.png
     └── images/         # (xem ghi chú trong assets/images/README.md)
 ```
 

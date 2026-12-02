@@ -1,5 +1,5 @@
 /* =============================================================================
-   FB Automator Pro — Xử lý tương tác cho landing page
+   ADA Facebook Automator — Xử lý tương tác cho landing page
    JavaScript thuần ES6+. Không framework, không build step.
    -----------------------------------------------------------------------------
    01. Khởi tạo / dò khả năng trình duyệt
@@ -597,8 +597,8 @@
         const price = btn.dataset.price || "";
 
         const message = price
-          ? "Chào shop, mình muốn mua " + plan + " (" + price + ") của FB Automator Pro."
-          : "Chào shop, mình muốn được tư vấn gói FB Automator Pro phù hợp.";
+          ? "Chào shop, mình muốn mua " + plan + " (" + price + ") của ADA Facebook Automator."
+          : "Chào shop, mình muốn được tư vấn gói ADA Facebook Automator phù hợp.";
 
         copyText(message)
           .then(function () {
